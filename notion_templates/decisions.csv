@@ -1,0 +1,9 @@
+DecisionID,Topic,Decision,Date,Owner,Impact,Reversible,Status
+D-001,Testnet,Use Base Sepolia for V1 full-stack UAT,2026-03-11,Orchestrator,High,Yes,Accepted
+D-002,Settlement Asset,Use mock USDC (6 decimals) for premium capital payout and yield,2026-03-11,Orchestrator,High,Yes,Accepted
+D-003,Premium Policy,Fully earned premium during active term with no mid-term refund in V1,2026-03-11,Orchestrator,High,No,Accepted
+D-004,Score Blend,Use 70/30 machine/cohort for machine-centric triggers and 30/70 for cohort-centric triggers,2026-03-11,RISK_ADMIN,Medium,Yes,Accepted
+D-005,Multiplier Curve,Use linear monotonic payout multiplier in V1 only,2026-03-11,RISK_ADMIN,High,Yes,Accepted
+D-006,Manual Review Rule,Route CRITICAL events with confidence <85% to manual review and target <=20% manual rate,2026-03-11,Risk Ops,High,Yes,Accepted
+D-007,Sprint Compression,Compress sprint to 4 days (Mar 11-Mar 14) with Mar 15 hypercare buffer,2026-03-11,Orchestrator,High,No,Accepted
+D-008,Escalation Policy,Ping user immediately whenever input is needed and do not wait for checkpoints,2026-03-11,Orchestrator,Medium,No,Accepted

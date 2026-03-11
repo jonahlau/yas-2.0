@@ -1,0 +1,7 @@
+Env,Component,Version,DateTime,Status,Notes,TxOrBuildRef
+staging-uat,contracts,uat-day1,2026-03-11 16:00,Scheduled,Initial Base Sepolia deployment with role setup,
+staging-uat,backend-core,uat-day2,2026-03-12 15:00,Scheduled,Ingest->trigger->attest->execute path online,
+staging-uat,indexer-replay,uat-day2,2026-03-12 18:00,Scheduled,Event stream and replay APIs online,
+staging-uat,buyer-lp-portal,uat-day3,2026-03-13 16:00,Scheduled,Cohort register deposit yield withdraw flows online,
+staging-uat,assurance-dashboard,uat-day3,2026-03-13 17:00,Scheduled,Ops dashboard critical widgets online,
+staging-uat,full-stack-cutover,uat-day4,2026-03-14 22:00,Scheduled,Production-like cutover and smoke suite,

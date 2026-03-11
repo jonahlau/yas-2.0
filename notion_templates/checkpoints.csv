@@ -1,0 +1,17 @@
+Checkpoint,DateTime,Type,Status,Summary,DecisionsNeeded,Blockers,Owner
+Day1-11:00,2026-03-11 11:00,Scope,Scheduled,Scope freeze and branch/worktree confirmation,Confirm Base Sepolia + mock USDC are final,None,Orchestrator
+Day1-15:00,2026-03-11 15:00,Integration,Scheduled,First integration review of ABI schema and service skeletons,None,None,Orchestrator
+Day1-19:00,2026-03-11 19:00,Flow,Scheduled,Run early smoke path for deployment and API health,None,Secrets/env setup completeness,Orchestrator
+Day1-22:30,2026-03-11 22:30,Go/No-Go,Scheduled,Assess Day 1 completion and Day 2 readiness,None,Any ABI freeze slippage,Orchestrator
+Day2-11:00,2026-03-12 11:00,Scope,Scheduled,Backend and indexer execution plan check,None,None,Orchestrator
+Day2-15:00,2026-03-12 15:00,Integration,Scheduled,Validate ingest->trigger->attest->contract path,None,None,Orchestrator
+Day2-19:00,2026-03-12 19:00,Flow,Scheduled,Publish tx hashes for backend path test,Any integration failures,Data reconciliation lag,Orchestrator
+Day2-22:30,2026-03-12 22:30,Go/No-Go,Scheduled,Approve Day 3 frontend convergence,None,None,Orchestrator
+Day3-11:00,2026-03-13 11:00,Scope,Scheduled,Frontend critical flow readiness check,None,None,Orchestrator
+Day3-15:00,2026-03-13 15:00,Integration,Scheduled,Validate buyer/LP + dashboard with live indexed data,None,Missing API fields,Orchestrator
+Day3-19:00,2026-03-13 19:00,Flow,Scheduled,Run end-to-end transaction journey and reconcile balances,None,Wallet UX failure states,Orchestrator
+Day3-22:30,2026-03-13 22:30,Go/No-Go,Scheduled,Gate into regression and cutover day,None,Open P0 defects,Orchestrator
+Day4-11:00,2026-03-14 11:00,Scope,Scheduled,Finalize cutover and UAT package tasks,None,None,Orchestrator
+Day4-15:00,2026-03-14 15:00,Integration,Scheduled,Pre-cutover integrated release candidate demo,None,None,Orchestrator
+Day4-19:00,2026-03-14 19:00,Flow,Scheduled,Final critical flow pass with evidence capture,None,None,Orchestrator
+Day4-22:30,2026-03-14 22:30,Go/No-Go,Scheduled,Final go-live gate and handover confirmation,None,None,Orchestrator

@@ -1,0 +1,7 @@
+GateItem,Owner,Status,Evidence,Notes
+Must-ship user flows succeed on testnet with tx hashes,QA/Automation Agent,Not Started,,Register cohort deposit premium deposit capital trigger payout/yield withdraw
+Frontend balances reconcile with indexed on-chain events,Indexer + Replay Agent,Not Started,,Run reconciliation report and attach output
+No open P0 defects,Orchestrator,Not Started,,P1 items require workaround owner and ETA
+Monitoring and alerting active,DevOps/SRE Agent,Not Started,,Signer failures payout failures reserve thresholds stale critical cases
+Runbook published (deploy rollback pause incident response),DevOps/SRE Agent,Not Started,,Link final runbook artifact
+UAT handover package delivered,Orchestrator,Not Started,,Include tx hashes screenshots deploy manifest and decision log

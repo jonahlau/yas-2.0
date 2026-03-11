@@ -1,0 +1,9 @@
+Agent,Owner,Branch,Worktree,Area,Status,Dependency,Notes
+Orchestrator,PM/Tech Lead,codex/orchestrator,../yas-orchestrator,"Program Control;Integration",In Progress,None,Owns merges checkpoints and go/no-go
+Smart Contract Agent,Protocol Engineer,codex/contracts,../yas-contracts,"Contracts;Deployment",Ready,Interface freeze required,Deploy Base Sepolia contracts and role config
+Backend Core Agent,Backend Engineer,codex/backend-core,../yas-backend,"Ingestion;Scoring;Trigger;Oracle",Ready,Contract ABI freeze,Owns ingest to payout decision path
+Indexer + Replay Agent,Data Engineer,codex/indexer-replay,../yas-indexer,"Indexer;Reconciliation;Replay",Ready,Contract events finalized,Owns event stream and time-machine APIs
+Buyer/LP Frontend Agent,Frontend Engineer,codex/frontend-buyer-lp,../yas-buyer-lp,"Portal;Wallet UX",Ready,API contracts,Owns cohort registration deposit yield and withdrawal UI
+Assurance Dashboard Agent,Frontend Engineer,codex/frontend-assurance-dashboard,../yas-dashboard,"Ops Dashboard;Workflow UI",Ready,Indexer APIs,Owns severity queue confidence reserve and workflow widgets
+QA/Automation Agent,QA Engineer,codex/qa-automation,../yas-qa,"E2E;Regression;Incident Drills",Ready,Integrated stack availability,Owns green path and monotonic test pack
+DevOps/SRE Agent,DevOps Engineer,codex/devops,../yas-devops,"CI/CD;Observability;Runbooks",In Progress,Cloud access + secrets,Owns env setup alerts and rollback runbook
